@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Live Chart App</title>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📊 Live Chart App</h1>
+
+  <!-- 🔐 AUTH SECTION -->
+  <h2>🔐 Login / Signup</h2>
+
+  <div id="authSection">
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="signup()">Sign Up</button>
+    <button onclick="login()">Login</button>
+  </div>
+
+  <div id="userSection" style="display:none;">
+    <p id="userEmail"></p>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <hr>
+
+  <!-- 👑 ADMIN PANEL -->
+  <div id="adminPanel" style="display:none;">
+    <h2>👑 Admin Dashboard</h2>
+    <p>You have admin privileges</p>
+  </div>
+
+  <!-- 📊 DATA INPUT (ADMIN ONLY) -->
+  <div id="dataControls" style="display:none;">
+    <input type="text" id="label" placeholder="Label">
+    <input type="number" id="value" placeholder="Value">
+    <button onclick="addData()">Add Data</button>
+  </div>
+
+  <!-- 📈 CHART TYPE -->
+  <select id="chartType" onchange="changeChartType()">
+    <option value="bar">Bar Chart</option>
+    <option value="line">Line Chart</option>
+    <option value="pie">Pie Chart</option>
+  </select>
+
+  <!-- 📊 CHART -->
+  <canvas id="myChart"></canvas>
+
+  <!-- 📋 DATA LIST -->
+  <h2>📋 Data List</h2>
+  <ul id="dataList"></ul>
+
+  <!-- SCRIPTS -->
+  <script src="firebase.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

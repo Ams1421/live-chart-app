@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f4f7;
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+}
+
+.form {
+  margin: 20px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+  width: 150px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+canvas {
+  max-width: 600px;
+  margin: 30px auto;
+}
